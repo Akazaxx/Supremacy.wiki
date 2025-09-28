@@ -1,1 +1,1 @@
-asdasd
+Tipps to start your Adventure
