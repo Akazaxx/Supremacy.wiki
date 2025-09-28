@@ -1,1 +1,0 @@
-Tipps to start your Adventure
