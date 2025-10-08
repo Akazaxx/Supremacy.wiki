@@ -17,3 +17,12 @@ Weed Abuser, Golden Murder, King of Chaos, Royal Destroyer, Ascension
 Blue Flame, Flash, The Rock 
 
 <img width="1013" height="767" alt="png" src="https://github.com/user-attachments/assets/eb163dcc-ac3e-4945-a4d5-7a59c0f75b9d" />
+
+Ghost Soul, Silent Soul, Avada kedavra
+
+<img width="1001" height="479" alt="titles" src="https://github.com/user-attachments/assets/a07e090a-064a-45b0-a5d4-335e47082a01" />
+
+Expelliarmus, Expecto Patronum, Lost Soul 
+
+<img width="996" height="509" alt="titles 2" src="https://github.com/user-attachments/assets/4c4f03eb-a656-4eda-a37c-d5673d19626b" />
+
