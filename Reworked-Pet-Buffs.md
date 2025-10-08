@@ -38,4 +38,39 @@ New Year Tiger
 
 <img width="1011" height="691" alt="imagevbcnvbnvb" src="https://github.com/user-attachments/assets/fddcbdb7-6c4e-4845-8040-eec1e886e37f" />
 
+Mad Professor Macavity
+
+<img width="987" height="623" alt="nbmbnmbmn" src="https://github.com/user-attachments/assets/c00a86bd-d1ec-46dd-ab18-024867871ef0" />
+
+Skelekat Groom
+
+<img width="1017" height="662" alt="njkmgjrfgfgh" src="https://github.com/user-attachments/assets/ba3ba72c-6ed8-43ed-a8d4-68ea7a8b2111" />
+
+Mini Asgobas Premium
+
+<img width="676" height="579" alt="image657567" src="https://github.com/user-attachments/assets/ac848541-e419-4a63-acb3-b72378bb4184" />
+
+Mini Alzanor Premium
+
+<img width="927" height="590" alt="567567657" src="https://github.com/user-attachments/assets/7631ca67-a595-4a60-a11e-7b24b961eaa0" />
+
+Mini Valehir premium 
+
+<img width="980" height="657" alt="678678678" src="https://github.com/user-attachments/assets/3d2a7ad5-0ec8-434e-912c-f32a80d8f9a2" />
+
+Mini Paimon Premium
+
+<img width="995" height="636" alt="9870890980" src="https://github.com/user-attachments/assets/29a271a8-76dd-4d9d-9e98-cc4db4b8328d" />
+
+Mini Belial Premium 
+
+<img width="950" height="559" alt="890890890" src="https://github.com/user-attachments/assets/1d68cc01-a550-44ea-b685-faaabe6019d0" />
+
+Mini Carno Premium 
+
+<img width="951" height="592" alt="90ß90ß90" src="https://github.com/user-attachments/assets/eb2bafd0-bb19-49b6-93d0-6f7ba7713c81" />
+
+Mini Kirollas Premium 
+
+<img width="934" height="558" alt="90ß90ß90ß" src="https://github.com/user-attachments/assets/8006114d-d4d9-46f8-b854-c836befad23e" />
 
