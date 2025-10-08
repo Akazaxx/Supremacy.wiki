@@ -1,4 +1,5 @@
 Fernon & Dragonrider Ressistance
+
 <img width="958" height="503" alt="sad" src="https://github.com/user-attachments/assets/ef880772-55b9-4879-b5a6-4173b99c2583" />
 
 Spirit King Gloves, Ancient Beast Gloves, Flying Dragon Gloves 
