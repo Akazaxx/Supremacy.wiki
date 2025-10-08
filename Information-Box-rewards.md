@@ -36,9 +36,7 @@
 
 <img width="294" height="653" alt="141" src="https://github.com/user-attachments/assets/513f93c2-7306-4af3-9943-2ae01a0d603e" />
 
-**Erenia:**
-
-<img width="293" height="649" alt="151" sr
+**Erenia:** 
 
 <img width="293" height="651" alt="152" src="https://github.com/user-attachments/assets/a1a7dc28-a2ce-4498-b70b-f3aead907778" />
 
