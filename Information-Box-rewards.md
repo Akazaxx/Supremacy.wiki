@@ -50,9 +50,7 @@
 
 <img width="295" height="652" alt="17" src="https://github.com/user-attachments/assets/922d2317-e3ac-421d-9074-feb124d21bd0" />
 
-**Kirollas:**
-
-<img width="289" height="652" alt="22" src="http
+**Kirollas:** 
 
 <img width="293" height="651" alt="23" src="https://github.com/user-attachments/assets/d2a3ce71-58ef-472e-9fc6-823c261afb4e" />
 s://github.com/user-attachments/assets/0bda146b-9bea-4d14-96f3-c30a4d4482d7" />
