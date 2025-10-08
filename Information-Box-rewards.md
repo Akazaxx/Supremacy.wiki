@@ -53,11 +53,8 @@
 **Kirollas:** 
 
 <img width="293" height="651" alt="23" src="https://github.com/user-attachments/assets/d2a3ce71-58ef-472e-9fc6-823c261afb4e" />
-s://github.com/user-attachments/assets/0bda146b-9bea-4d14-96f3-c30a4d4482d7" />
 
 **Carno:**
-
-<img width="292" height="652" alt=
 
 <img width="292" height="654" alt="25" src="https://github.com/user-attachments/assets/4a4a1038-0ac6-4d19-9dc1-73bbb5fb8ebc" />
 "24" src="https://github.com/user-attachments/assets/e24a2df1-2e9e-41dd-af6b-065e4454f950" />
