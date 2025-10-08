@@ -120,10 +120,7 @@
 
 **Asgobas IC:**
 
-<img width="293" height="6
-
 <img width="291" height="652" alt="asgag" src="https://github.com/user-attachments/assets/ee6684ac-a542-4d43-92be-4c6c59e2d91e" />
-55" alt="asgagag" src="https://github.com/user-attachments/assets/13cb890d-1dfd-4a46-8348-2ae101b0e4be" />
 
 **Royal Hero IC box:**
 
