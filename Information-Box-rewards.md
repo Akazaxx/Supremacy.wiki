@@ -1,4 +1,4 @@
-**Mother Cuby: **
+**Mother Cuby:**
 
 <img width="292" height="473" alt="7" src="https://github.com/user-attachments/assets/f10df46a-4b8d-4b36-9f58-d7ce6c15facd" />
 
