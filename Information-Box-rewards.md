@@ -41,7 +41,6 @@ Erenia:
 <img width="293" height="649" alt="151" sr
 
 <img width="293" height="651" alt="152" src="https://github.com/user-attachments/assets/a1a7dc28-a2ce-4498-b70b-f3aead907778" />
-c="https://github.com/user-attachments/assets/2723c819-d27d-4747-b9ea-aad42c0a4643" />
 
 Fernon: 
 
