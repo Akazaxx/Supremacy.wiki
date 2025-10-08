@@ -57,7 +57,6 @@
 **Carno:**
 
 <img width="292" height="654" alt="25" src="https://github.com/user-attachments/assets/4a4a1038-0ac6-4d19-9dc1-73bbb5fb8ebc" />
-"24" src="https://github.com/user-attachments/assets/e24a2df1-2e9e-41dd-af6b-065e4454f950" />
 
 **Belial:**
 
