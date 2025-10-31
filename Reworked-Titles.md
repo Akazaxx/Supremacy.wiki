@@ -26,3 +26,6 @@ Expelliarmus, Expecto Patronum, Lost Soul
 
 <img width="996" height="509" alt="titles 2" src="https://github.com/user-attachments/assets/4c4f03eb-a656-4eda-a37c-d5673d19626b" />
 
+Born to Kill, Fight Challenger, Shield of defence
+
+<img width="939" height="390" alt="title 1" src="https://github.com/user-attachments/assets/e45d85f2-7a22-4ecb-8c5f-fd984a7b0221" />
