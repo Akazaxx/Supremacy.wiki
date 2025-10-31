@@ -7,4 +7,4 @@ Upgrade your game with some fresh tools!
 
 Daily Quests: 
 
-<img width="1435" height="918" alt="Screenshot 2025-10-31 160104" src="https://github.com/user-attachments/assets/784e44b8-a0db-484f-8bd2-c51b698c4ea8" />
+<img width="1010" height="769" alt="Screenshot 2025-10-31 160211" src="https://github.com/user-attachments/assets/64ca5ef8-1437-49b1-90f8-b3df8d8d2ba8" />
