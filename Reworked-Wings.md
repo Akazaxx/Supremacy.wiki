@@ -170,3 +170,19 @@ Divine Brillant Wings:
 Supreme Cybernetic Wings:
 
 <img width="860" height="629" alt="qweqwelöäöä" src="https://github.com/user-attachments/assets/bb983ccc-f27e-41e7-992b-c781f504f7ac" />
+
+Gossamer Wings: 
+
+<img width="524" height="444" alt="gossamer" src="https://github.com/user-attachments/assets/9dcf3841-2f8b-4449-a956-2c26fa195742" />
+
+Christmas Tree Wings: 
+
+<img width="763" height="537" alt="christmas tree wings" src="https://github.com/user-attachments/assets/2cab78a0-e1c7-4675-ba98-184219692a0b" />
+
+Full Mosaic Wings: 
+
+<img width="696" height="587" alt="full mosaic wings" src="https://github.com/user-attachments/assets/83ca93bd-5acd-4fd9-8b57-add082552a40" />
+
+Fireblood Wings: 
+
+<img width="783" height="511" alt="fireblood wings" src="https://github.com/user-attachments/assets/59767fa5-85c2-4013-87bc-2b0be5de7779" />
