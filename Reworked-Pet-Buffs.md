@@ -74,3 +74,7 @@ Mini Kirollas Premium
 
 <img width="934" height="558" alt="90ß90ß90ß" src="https://github.com/user-attachments/assets/8006114d-d4d9-46f8-b854-c836befad23e" />
 
+Tame Crystal Rat & 16th Anniversary Raidbowcake 
+
+<img width="929" height="612" alt="petbuffs" src="https://github.com/user-attachments/assets/103984a9-f600-4ded-bde9-c053e4a201f7" />
+
