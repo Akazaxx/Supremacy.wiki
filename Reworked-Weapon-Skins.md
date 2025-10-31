@@ -33,3 +33,12 @@ Summer Fruit Skins:
 Floral Skins: 
 
 <img width="1001" height="544" alt="90ß90ß90ß" src="https://github.com/user-attachments/assets/039056ac-b9c5-4b1b-9e91-9a7f08bb7516" />
+
+Golden Laser Skins:
+
+<img width="975" height="752" alt="weaponskin" src="https://github.com/user-attachments/assets/3cf60f7d-d488-4991-a69a-4cd0c8851afe" />
+
+Lime Laser Skins: 
+
+<img width="1016" height="750" alt="weaponskin2" src="https://github.com/user-attachments/assets/6694e07c-e1e1-4647-8801-465b32fe684c" />
+
