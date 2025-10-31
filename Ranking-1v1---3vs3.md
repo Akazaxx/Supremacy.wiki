@@ -58,8 +58,7 @@ At the end of each month, the top 10 ranked players will receive exclusive rewar
 🎁 Arena Ticket Exchange
 PvP Arena Tickets can be exchanged at a special NPC to craft unique rewards, including:
 
-<img width="1009" height="779" alt="Screenshot 2025-10-31 160319" src="https://github.com/user-attachments/assets/e91585c3-dffa-4404-9178-b4b9fa791571" />
-
+<img width="1017" height="785" alt="Screenshot 2025-10-31 160454" src="https://github.com/user-attachments/assets/54662878-9bf1-425c-aa8c-3d432adddcfe" />
 
 - Permanent buffs
 
