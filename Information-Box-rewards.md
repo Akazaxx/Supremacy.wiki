@@ -134,3 +134,11 @@
 
 <img width="953" height="689" alt="squid" src="https://github.com/user-attachments/assets/a13c69d9-2b74-45ce-97e6-075f120829ef" />
 
+**RBB Coins Box:** 
+<img width="970" height="693" alt="rbb coins" src="https://github.com/user-attachments/assets/7461dbe1-290b-4bf7-9c4f-dacd143f1335" />
+
+<img width="785" height="723" alt="rbb coins 2" src="https://github.com/user-attachments/assets/37027c4e-54cd-4079-b139-e22e6cb29e7a" />
+
+**Divine Memories Jackpot Box**: 
+
+<img width="960" height="677" alt="jackpot box" src="https://github.com/user-attachments/assets/52fd2b28-fab4-478a-9462-5860901d86b1" />
