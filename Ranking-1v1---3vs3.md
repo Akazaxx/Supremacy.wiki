@@ -5,7 +5,8 @@ Get ready to prove your strength in the arena! Here's everything you need to kno
 🏁 How to Join
 You can register through the designated NPC in town, choosing between 1v1 or 3v3 battles during the available registration time slots.
 
-<img width="1007" height="760" alt="Screenshot 2025-10-31 155013" src="https://github.com/user-attachments/assets/4f4ce409-cd19-41e8-9969-99a3800e2242" />
+<img width="1009" height="779" alt="Screenshot 2025-10-31 160319" src="https://github.com/user-attachments/assets/554d7921-9ede-461c-aaac-d2f330b16694" />
+
 
 🛡️ Minimum Requirement:
 🔸 You must be at least HLevel 30 to participate.
