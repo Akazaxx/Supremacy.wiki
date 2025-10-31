@@ -57,11 +57,13 @@ At the end of each month, the top 10 ranked players will receive exclusive rewar
 🎁 Arena Ticket Exchange
 PvP Arena Tickets can be exchanged at a special NPC to craft unique rewards, including:
 
-Permanent buffs
+<img width="1426" height="911" alt="image" src="https://github.com/user-attachments/assets/e77c365d-9181-41b6-a5dc-e3a7b800ce33" />
 
-Cosmetic wings
+- Permanent buffs
 
-And more!
+- Cosmetic wings
+
+- And more!
 
 🎖️ Participation Rewards
 Both winning and losing teams will receive participation rewards at the end of each match.
