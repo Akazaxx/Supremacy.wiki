@@ -186,3 +186,7 @@ Full Mosaic Wings:
 Fireblood Wings: 
 
 <img width="783" height="511" alt="fireblood wings" src="https://github.com/user-attachments/assets/59767fa5-85c2-4013-87bc-2b0be5de7779" />
+
+Demon thunder Wings: 
+
+<img width="631" height="544" alt="demon thunder wings" src="https://github.com/user-attachments/assets/3d1e1573-a4b0-4a28-9881-23a811c4b7ea" />
