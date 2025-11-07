@@ -1,6 +1,7 @@
 **If you click on the quest icon at the bottom of the screen, a window will appear with all available quests, including hunting quests for each act. These reset every 24 hours and can be completed again. You can obtain valuable items from the reward chests.**
 
-<img width="1919" height="1070" alt="image" src="https://github.com/user-attachments/assets/e91078e0-7d21-41d7-8681-647eed69ffaa" />
+<img width="1019" height="784" alt="image" src="https://github.com/user-attachments/assets/6cc4c14c-93ed-40e3-b8f9-21b2e8c298a5" />
+
 
 **Act 1-3 Daily Boxes:**
 
