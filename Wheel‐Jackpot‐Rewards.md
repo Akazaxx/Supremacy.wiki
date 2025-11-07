@@ -200,6 +200,16 @@
 
 🌑 Dark Oblivia Wings (1)
 
+🔥 Fire Blood Wings (1)
+
+⚡Demon Thunder Wings (1)
+
+👾 Full Mosaic Wings (1)
+
+🎄 Christmas tree Wings (1) 
+
+🧚‍♀️ Gossamer wings (all Colors) (1)
+
 🌟 Sayan Wings (1)
 
 🔥 Mecha Flame Wings (1)
