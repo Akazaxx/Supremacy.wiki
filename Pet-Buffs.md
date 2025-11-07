@@ -48,31 +48,32 @@
 
 **Mini Asgobas Premium**
 
-<img width="676" height="579" alt="image657567" src="https://github.com/user-attachments/assets/ac848541-e419-4a63-acb3-b72378bb4184" />
+<img width="295" height="328" alt="asgobas" src="https://github.com/user-attachments/assets/c4dfa1a4-a48b-4658-8c2f-ff6f99f277a7" />
 
 **Mini Alzanor Premium**
 
-<img width="927" height="590" alt="567567657" src="https://github.com/user-attachments/assets/7631ca67-a595-4a60-a11e-7b24b961eaa0" />
+<img width="296" height="322" alt="alzanor" src="https://github.com/user-attachments/assets/b7051712-55b1-4d50-bb42-f9ce77967c09" />
 
 **Mini Valehir premium** 
 
-<img width="980" height="657" alt="678678678" src="https://github.com/user-attachments/assets/3d2a7ad5-0ec8-434e-912c-f32a80d8f9a2" />
+<img width="295" height="331" alt="valehir" src="https://github.com/user-attachments/assets/941d6282-0654-48db-815c-9684d90859cc" />
 
 **Mini Paimon Premium**
 
-<img width="995" height="636" alt="9870890980" src="https://github.com/user-attachments/assets/29a271a8-76dd-4d9d-9e98-cc4db4b8328d" />
+<img width="305" height="335" alt="paimon" src="https://github.com/user-attachments/assets/f959eccf-2a44-425e-baa9-5387d9f468f7" />
 
 **Mini Belial Premium**
 
-<img width="950" height="559" alt="890890890" src="https://github.com/user-attachments/assets/1d68cc01-a550-44ea-b685-faaabe6019d0" />
+<img width="297" height="326" alt="belial" src="https://github.com/user-attachments/assets/4a5d112c-2ba2-4c31-94d2-e1c3363927ba" />
+
 
 **Mini Carno Premium** 
 
-<img width="951" height="592" alt="90ß90ß90" src="https://github.com/user-attachments/assets/eb2bafd0-bb19-49b6-93d0-6f7ba7713c81" />
+<img width="293" height="332" alt="carno" src="https://github.com/user-attachments/assets/76dfcfac-f421-4894-9629-34b084e3ee1c" />
 
 **Mini Kirollas Premium**
 
-<img width="934" height="558" alt="90ß90ß90ß" src="https://github.com/user-attachments/assets/8006114d-d4d9-46f8-b854-c836befad23e" />
+<img width="306" height="341" alt="kiro" src="https://github.com/user-attachments/assets/3da2fb07-cb7a-4be3-bd6b-261f50b5fa4f" />
 
 **Tame Crystal Rat & 16th Anniversary Raidbowcake** 
 
