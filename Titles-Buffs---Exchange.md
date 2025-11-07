@@ -1,3 +1,7 @@
+You can obtain titles through the "Title and Pet special box reward" or the Memories box. Some titles can even be crafted. To do so, visit this NPC in NosVille!
+
+<img width="1019" height="786" alt="image" src="https://github.com/user-attachments/assets/9e1b9284-a0df-4b65-8c2e-a3d2265e9514" />
+
 **Zoro, OnePiece, Kaioken, Clown, KarateKid**
 
 <img width="976" height="685" alt="WWWW" src="https://github.com/user-attachments/assets/4cdf8aa1-0b84-414d-91b2-e4271f818a7c" />
