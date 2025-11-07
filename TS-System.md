@@ -1,5 +1,5 @@
-Ts System:
-With our TS system, you have the opportunity to complete the timespaces 10 times a day and earn rewards! The TimeSpaces are distributed throughout NosMemories.
+**Ts System:**
+**With our TS system, you have the opportunity to complete the timespaces 10 times a day and earn rewards! The TimeSpaces are distributed throughout NosMemories.**
 
 
 
