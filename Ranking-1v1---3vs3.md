@@ -66,11 +66,11 @@
 
 - And more!
 
-🎖️ Participation Rewards
-Both winning and losing teams will receive participation rewards at the end of each match.
+🎖️ **Participation Rewards**
+**Both winning and losing teams will receive participation rewards at the end of each match.**
 
-🛑 Matchmaking Fairness
-A cooldown system prevents the same players from being matched against each other within 10 minutes, ensuring fair and diverse battles.
+🛑 **Matchmaking Fairness**
+**A cooldown system prevents the same players from being matched against each other within 10 minutes, ensuring fair and diverse battles.**
 
-🔥 Step into the arena, climb the ranks, and earn your glory!
-May the best fighters rise to the top!
+🔥 **Step into the arena, climb the ranks, and earn your glory!**
+**May the best fighters rise to the top!**
