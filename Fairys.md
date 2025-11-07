@@ -1,4 +1,4 @@
-**Erenia Fairys: **
+**Erenia Fairys:**
 
 **Max Level 80%**
 
@@ -10,7 +10,7 @@
 
 <img width="1021" height="520" alt="zenas" src="https://github.com/user-attachments/assets/9e14a9e7-f7df-4871-b09c-09795dc2a3ca" />
 
-**Fernon Fairys: **
+**Fernon Fairys:**
 
 **Max Level 80%.**
 **Once your Fernon Fairy reaches 80%, you can use 50x Fairy Boost levels on it to boost your Fernon to a full 120%!**
