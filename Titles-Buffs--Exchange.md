@@ -1,4 +1,4 @@
-You can obtain titles through the "Title and Pet special box reward" or the Memories box. Some titles can even be crafted. To do so, visit this NPC in NosVille!
+**You can obtain titles through the "Title and Pet special box reward" or the Memories box. Some titles can even be crafted. To do so, visit this NPC in NosVille!**
 
 <img width="1019" height="786" alt="image" src="https://github.com/user-attachments/assets/9e1b9284-a0df-4b65-8c2e-a3d2265e9514" />
 
