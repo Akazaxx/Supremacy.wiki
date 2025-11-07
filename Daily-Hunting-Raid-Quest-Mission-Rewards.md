@@ -1,4 +1,4 @@
-**If you click on the quest icon at the bottom of the screen, a window will appear with all available quests, including hunting quests for each act. These reset every 24 hours and can be completed again. You can obtain valuable items from the reward chests.**
+**If you click on the quest icon at the bottom of the screen, a window will appear with all available quests, including hunting and Raid quests for each act. These reset every 24 hours and can be completed again. You can obtain valuable items from the reward chests.**
 
 <img width="1019" height="784" alt="image" src="https://github.com/user-attachments/assets/6cc4c14c-93ed-40e3-b8f9-21b2e8c298a5" />
 
