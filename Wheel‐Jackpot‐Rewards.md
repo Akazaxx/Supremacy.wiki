@@ -92,6 +92,8 @@
 
 🤖 MechaMog Bead (1)
 
+🧌 Tame Crystal Rat (1)
+
 🎩 MR Trickles (1)
 
 🎮 Magic Yuna PSP (1)
