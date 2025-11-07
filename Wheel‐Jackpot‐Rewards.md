@@ -268,6 +268,10 @@
 
 🤖 Divine Cybernetic Wings (1) – Super Reward
 
+🗡️ Lime Laser Skin Weapon chest (1)
+
+🗡️ Golden Laser Skin Weapon chest (1) 
+
 🔫 Laser Skin Weapon Chest (1) – Super Reward
 
 🔥 Drone (Fire) (1) – Super Reward
