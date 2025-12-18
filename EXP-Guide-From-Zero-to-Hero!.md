@@ -4,8 +4,9 @@
 
 **The complete EXP guide in one video!**
 
+<img width="1536" height="1024" alt="cf7120fc-3bbe-4563-959a-f2282378f6ce" src="https://github.com/user-attachments/assets/a5f887e3-bfea-48f2-a6f8-c37b7230c9fb" />
 
-<img width="1536" height="1024" alt="64e9f958-93fa-4e4a-9baf-7370f07a63b2" src="https://github.com/user-attachments/assets/2e86b4d2-23e9-4b8e-9e29-1b195fd667ee" />
+
 
 
 
