@@ -1,11 +1,14 @@
 **Visit our official YouTube channel!**
 
-**https://www.youtube.com/@Memoriesnostale**
+
 
 **The complete EXP guide in one video!**
 
-**https://www.youtube.com/watch?v=fm1CqshozD0**
+
+
+https://github.com/user-attachments/assets/4a3e04bb-c53d-4ef3-8d6f-c1e054df43a7
 
 
 
-<img width="319" height="302" alt="image" src="https://github.com/user-attachments/assets/5dfe6a80-0513-4b0c-a61b-0ee42b3951e4" />
+
+
