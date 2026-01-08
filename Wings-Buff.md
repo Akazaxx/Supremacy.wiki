@@ -190,3 +190,35 @@ Fireblood Wings:
 Demon thunder Wings: 
 
 <img width="631" height="544" alt="demon thunder wings" src="https://github.com/user-attachments/assets/3d1e1573-a4b0-4a28-9881-23a811c4b7ea" />
+
+Land wings: 
+
+<img width="752" height="467" alt="land wings" src="https://github.com/user-attachments/assets/db3c1f9f-ff65-4d6f-90a1-b1d4d942f8e5" />
+
+Sky wings: 
+
+<img width="754" height="484" alt="sky wings" src="https://github.com/user-attachments/assets/07df562e-8d0b-402d-a34d-685a4d0b1aa4" />
+
+Killer wings: 
+
+<img width="729" height="534" alt="killer wings" src="https://github.com/user-attachments/assets/1b7082b6-bc4e-4943-af27-ca3cb8a963fb" />
+
+Spartan wings: 
+
+<img width="791" height="479" alt="spartan wings" src="https://github.com/user-attachments/assets/3a55e7df-326b-4b5c-8ab2-014f01500f3b" />
+
+Panic wings: 
+
+<img width="668" height="494" alt="panic wings" src="https://github.com/user-attachments/assets/688b5460-34ec-4be2-b0ee-6df90273e61d" />
+
+Sniper Wings: 
+
+<img width="624" height="428" alt="sniper wings" src="https://github.com/user-attachments/assets/c1e197b1-0c6e-495d-8479-93ef7d2024ca" />
+
+Iconic Wings: 
+
+<img width="709" height="418" alt="iconic wings" src="https://github.com/user-attachments/assets/66f97162-2d92-401f-98bc-8c62b00ba49f" />
+
+Hunter wings: 
+
+<img width="640" height="462" alt="hunter wings" src="https://github.com/user-attachments/assets/cce995ef-4a54-492c-80e4-bb0532ece313" />
